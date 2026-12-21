@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Canteen</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header id="home">
+    <h1>Campus Canteen</h1>
+    <p>Online Food Ordering System</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#variables">Variables</a>
+    <a href="#functions">Functions</a>
+    <a href="#events">Events</a>
+    <a href="#triggers">Event Triggers</a>
+    <a href="#popups">Popups</a>
+    <a href="#menu">Food Menu</a>
+    <a href="#cart">Cart</a>
+</nav>
+
+<main>
+
+    <section class="hero">
+        <h2>Welcome to Campus Canteen</h2>
+        <p>Fresh food, affordable prices and quick orders.</p>
+        <a class="link-button" href="#menu">Explore Menu</a>
+    </section>
+
+    
+    <section id="menu">
+        <h2>Food Menu</h2>
+        <input type="search" id="search"
+               placeholder="Search food items...">
+        <div id="foodMenu" class="food-grid"></div>
+    </section>
+
+    
+    <section id="cart">
+        <h2> Shopping Cart</h2>
+        <div id="cartItems">Your cart is empty.</div>
+
+        <div class="bill">
+            <p>Subtotal: ₹<span id="subtotal">0.00</span></p>
+            <p>Discount (10%): ₹<span id="discount">0.00</span></p>
+            <p>GST (5%): ₹<span id="gst">0.00</span></p>
+            <h3>Final Bill: ₹<span id="total">0.00</span></h3>
+        </div>
+
+        <button id="orderBtn">Place Order</button>
+        <p id="orderStatus" role="status"></p>
+    </section>
+
+    <section id="variables">
+        <h2>1. JavaScript Variables & Scope</h2>
+        <p>
+            var is function-scoped, let is block-scoped
+            and can be reassigned, and const cannot be reassigned.
+        </p>
+        <button id="scopeBtn">Explore Variable Scope</button>
+        <pre id="scopeResult"></pre>
+    </section>
+
+
+    <section id="functions">
+        <h2>2. JavaScript Functions</h2>
+        <p>Click each button to execute the corresponding function.</p>
+        <button data-function="declaration">Function Declaration</button>
+        <button data-function="expression">Function Expression</button>
+        <button data-function="arrow">Arrow Function</button>
+        <button data-function="anonymous">Anonymous Function</button>
+        <button data-function="iife">IIFE</button>
+        <button data-function="welcome">Without Parameters</button>
+        <pre id="functionResult"></pre>
+    </section>
+
+    <section id="events">
+        <h2>3. JavaScript Events</h2>
+        <p>Test mouse, keyboard and form events.</p>
+
+        <button id="mouseBtn">Test Mouse Events</button>
+        <button id="keyboardBtn">Test Keyboard Events</button>
+
+        <form id="testForm">
+            <label for="eventInput">Enter text</label>
+            <input id="eventInput" placeholder="Type here">
+            <button type="submit">Test Form Events</button>
+        </form>
+
+        <pre id="eventResult"></pre>
+    </section>
+
+    <section id="triggers">
+        <h2>4. Event Triggers & Handling</h2>
+        <p>Demonstrate click(), dispatchEvent() and event listeners.</p>
+
+        <button onclick="inlineExample()">Inline Event</button>
+        <button id="propertyBtn">DOM Property</button>
+        <button id="triggerBtn">Trigger Event</button>
+        <button id="autoBtn">Auto Add to Cart</button>
+        <button id="removeListenerBtn">Remove Event Listener</button>
+        <button id="customBtn">Generate Custom Event</button>
+
+        <pre id="triggerResult"></pre>
+    </section>
+
+
+    <section id="popups">
+        <h2>5. JavaScript Popup Boxes</h2>
+        <p>Try alert, confirm and prompt boxes.</p>
+
+        <button id="alertBtn">Alert Box</button>
+        <button id="confirmBtn">Confirm Order</button>
+        <button id="promptBtn">Enter Customer Name</button>
+
+        <p id="customer"></p>
+        <pre id="popupResult"></pre>
+    </section>
+
+</main>
+
+<footer>
+    <p>Campus Canteen | Web Technology Lab</p>
+</footer>
+
+</body>
+</html>
